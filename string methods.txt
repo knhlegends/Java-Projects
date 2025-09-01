@@ -1,0 +1,60 @@
+//methods of string
+public class Java
+{
+    public static void main(String args[])
+    {
+        //1. length of th string 
+        String name = "Naman"; //string decleared
+        int length = name.length(); // method using int
+        System.out.println("Length of the a: " + name.length()); //print
+        
+        //2.charAt
+        String name2 = "Tanuj"; //it will br read as 0,1,2,3,4
+        System.out.println("Character at the index 2: " + name2.charAt(2));
+        
+        //3.to uppercase and lowercase
+        String name3 = "hariom";
+        System.out.println("Uppercase: " + name3.toUpperCase());
+        System.out.println("Lowercasr: " + name3.toLowerCase());
+        
+        //4.contains
+        String name4 = "Karan";
+        System.out.println("Does name4 contains ar: " + name4.contains("ar"));
+        
+        //5.equals or equals not
+        String a = "Home";
+        String b = "HOME";
+        System.out.println("Does a equal to b: " + a.equals(b));
+        System.out.println("Does a equal to b ignore: " + a.equalsIgnoreCase(b));
+        
+        //6.Substring (begin,end)
+        String str = "Maharastra";//0,1,2,3,4,5,6,7,8,9
+        System.out.println("Begin: " + str.substring(0,2)); //0,1
+        System.out.println("End: " + str.substring(3)); //0...9
+        
+        //7.replace(old,new)
+        String h = "Ronaldo is best";
+        System.out.println("replaced word is: " + h.replace("best","Goat"));
+        System.out.println("replace: " + h.replace("on","zz"));
+        
+        //8.trim()
+        String knh = "         Life is good      ";
+        System.out.println(knh.trim());
+        
+        //9.inexof/lastindex of
+        String j = "Naman";
+        System.out.println("position of a: " + j.indexOf("a"));
+        System.out.println("last position of a: " + j.lastIndexOf("a"));
+        
+        //10.starts with end with
+        String qw = "Kangaroo";
+        System.out.println("dies this word starts with K: " + qw.startsWith("K"));
+        System.out.println("Does this words ends with p: " + qw.endsWith("p"));
+        
+        //done.
+        
+        
+        
+        
+    }
+}
